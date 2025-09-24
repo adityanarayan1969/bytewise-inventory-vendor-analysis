@@ -1,0 +1,12 @@
+# Bytewise Inventory and Vendor Analysis
+__MACOSX/
+__pycache__/
+logs/
+*.db
+*.log
+*.pyc
+.DS_Store
+.env
+.ipynb_checkpoints/
+data/purchases.csv
+data/sales.csv
